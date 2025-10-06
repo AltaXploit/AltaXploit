@@ -19,7 +19,7 @@
 - 💻 Skilled in **penetration testing, vulnerability analysis, and security research**.  
 - 🔥 Love breaking and securing systems ethically!  
 - 📚 Always learning and improving my cybersecurity skills.  
-- 💀 **"With great power comes great responsibility!"**  
+- 💀 **"With great power comes great responsibility! 💀 "**  
 
 ---
 
