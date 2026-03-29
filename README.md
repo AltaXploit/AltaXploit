@@ -15,7 +15,7 @@
 ---
 
 ## 🚀 About Me:
-- 🛡️ I’m **Muhammad Alwaz**, a 15-year-old passionate about **Ethical Hacking, Cybersecurity, and Penetration Testing**.  
+- 🛡️ I’m **Muhammad Alwaz**, a 16-year-old passionate about **Ethical Hacking, Cybersecurity, and Penetration Testing**.  
 - 💻 Skilled in **penetration testing, vulnerability analysis, and security research**.  
 - 🔥 Love breaking and securing systems ethically!  
 - 📚 Always learning and improving my cybersecurity skills.  
