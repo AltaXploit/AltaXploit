@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=35&duration=4000&pause=1000&color=000000&center=true&vCenter=true&width=800&lines=%F0%9F%94%A5+HI+I+AM+MUHAMMAD+ALWAZ+%F0%9F%98%8E;%F0%9F%9A%80+WELCOME+TO+ALTA+XPLOIT+WORLD+%F0%9F%94%A5" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=35&duration=4000&pause=1000&color=000000&center=true&vCenter=true&width=800&lines=%F0%9F%94%A5+HI+I+AM+MUHAMMAD+ALWAZ+%F0%9F%98%8E;%F0%9F%9A%80+WELCOME+TO+ALTAXPLOIT+WORLD+%F0%9F%94%A5" alt="Typing SVG" />
   </a>
 </p>
 
