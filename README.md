@@ -62,7 +62,7 @@
 
 ## 📞 Connect With Me:
 <p align="center">
-  <a href="mailto:altabross@gmail.com">
+  <a href="mailto:alta@alwaz.co.uk">
     <img src="https://img.shields.io/badge/Gmail-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 
